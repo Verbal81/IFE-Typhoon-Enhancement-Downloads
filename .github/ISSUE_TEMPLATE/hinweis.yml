@@ -1,28 +1,17 @@
 name: "Hinweis oder Vorschlag"
-description: "Dir ist etwas aufgefallen oder du hast eine Idee, wie der Mod besser wird? Hier rein."
+description: "Idee oder Hinweis zum Typhoon Enhancement Mod (Einsitzer)? Hier rein."
 title: "[Hinweis] "
 labels: ["hinweis"]
 body:
   - type: markdown
     attributes:
       value: |
+        > **Support gibt es hier nur für den Eurofighter Typhoon Enhancement Mod (Einsitzer).**
+
         Danke für deinen Hinweis! Jeder Hinweis wird gesammelt und nach und nach abgearbeitet.
         Wenn etwas **kaputt** ist, nimm bitte lieber das Formular **„Problem melden“**.
 
         Alles hier ist **öffentlich sichtbar**.
-
-  - type: dropdown
-    id: paket
-    attributes:
-      label: Worum geht es?
-      options:
-        - Typhoon Enhancement (Einsitzer)
-        - TWIN (Zweisitzer)
-        - Beide
-        - Installation / Updates
-        - Sonstiges
-    validations:
-      required: true
 
   - type: dropdown
     id: bereich
@@ -60,7 +49,7 @@ body:
   - type: input
     id: versionen
     attributes:
-      label: Versionen (falls bekannt)
-      description: Aus „Status und Hilfe“, z. B. „Enhancement 1.38.36, TWIN 1.0.37“
+      label: Version (falls bekannt)
+      description: Aus „Status und Hilfe“, z. B. „1.38.36“
     validations:
       required: false
