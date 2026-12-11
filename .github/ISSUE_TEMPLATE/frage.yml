@@ -1,0 +1,22 @@
+name: "Frage stellen"
+description: "Du hast eine Frage zur Installation oder Bedienung? Hier fragen."
+title: "[Frage] "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Stell deine Frage einfach in eigenen Worten. Alles hier ist **öffentlich sichtbar**.
+  - type: textarea
+    id: frage
+    attributes:
+      label: Deine Frage
+    validations:
+      required: true
+  - type: input
+    id: versionen
+    attributes:
+      label: Versionen (falls bekannt)
+      description: Aus „Status und Hilfe“, z. B. „Enhancement 1.38.36, TWIN 1.0.37“
+    validations:
+      required: false

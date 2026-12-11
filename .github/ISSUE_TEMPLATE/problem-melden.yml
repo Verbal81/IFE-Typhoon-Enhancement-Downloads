@@ -1,0 +1,108 @@
+name: "Problem melden"
+description: "Etwas funktioniert nicht mit Typhoon Enhancement oder TWIN? Hier melden."
+title: "[Problem] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke, dass du das Problem meldest! Bitte fülle die Felder so gut wie möglich aus.
+        Du musst nichts Technisches wissen. Wichtig sind vor allem die **Versionen** und das **Support-ZIP**.
+
+        **So findest du die Versionen:** Öffne das Programm **„Status und Hilfe“**. Dort stehen die Versionen von Enhancement und TWIN.
+
+        **Hinweis:** Alles, was du hier schreibst oder anhängst, ist **öffentlich sichtbar**.
+
+  - type: dropdown
+    id: paket
+    attributes:
+      label: Welches Flugzeug ist betroffen?
+      options:
+        - Typhoon Enhancement (Einsitzer)
+        - TWIN (Zweisitzer)
+        - Beide
+        - Weiß ich nicht
+    validations:
+      required: true
+
+  - type: input
+    id: version-enhancement
+    attributes:
+      label: Version Typhoon Enhancement
+      description: Steht in „Status und Hilfe“. Wenn nicht installiert, schreib „nicht installiert“.
+      placeholder: "z. B. 1.38.36"
+    validations:
+      required: true
+
+  - type: input
+    id: version-twin
+    attributes:
+      label: Version TWIN
+      description: Steht in „Status und Hilfe“. Wenn nicht installiert, schreib „nicht installiert“.
+      placeholder: "z. B. 1.0.37"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: msfs
+    attributes:
+      label: Welcher Flugsimulator?
+      options:
+        - MSFS 2024
+        - MSFS 2020
+        - Beide
+    validations:
+      required: true
+
+  - type: dropdown
+    id: store
+    attributes:
+      label: Wo hast du den Simulator gekauft?
+      options:
+        - Steam
+        - Microsoft Store / Xbox App
+        - Weiß ich nicht
+    validations:
+      required: false
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Was ist passiert?
+      description: Beschreibe kurz, was nicht funktioniert. Fehlermeldungen gern abschreiben oder als Bildschirmfoto einfügen.
+      placeholder: "z. B. Nach dem Update startet das Cockpit dunkel, die Displays bleiben schwarz."
+    validations:
+      required: true
+
+  - type: textarea
+    id: schritte
+    attributes:
+      label: Wie kann man das Problem nachstellen?
+      description: Was hast du gemacht, bevor das Problem auftrat?
+      placeholder: |
+        1. Simulator gestartet
+        2. Typhoon auf Flugplatz XY ausgewählt
+        3. ...
+    validations:
+      required: false
+
+  - type: textarea
+    id: support-zip
+    attributes:
+      label: Support-ZIP
+      description: |
+        In **„Status und Hilfe“** auf den Knopf zum Erstellen des Support-ZIPs klicken.
+        Die ZIP-Datei dann einfach **hier in dieses Feld ziehen** (oder unten auf das Feld klicken und die Datei auswählen).
+      placeholder: "ZIP-Datei hierher ziehen"
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: check
+    attributes:
+      label: Kurz geprüft
+      options:
+        - label: Ich habe beide Pakete (Enhancement und TWIN) auf die neueste Version gebracht, oder ich nutze nur eines davon.
+          required: false
+        - label: Ich habe den Simulator nach dem Update einmal neu gestartet.
+          required: false

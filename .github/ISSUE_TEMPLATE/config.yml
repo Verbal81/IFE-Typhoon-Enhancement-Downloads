@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "Downloads und Updates"
+    url: https://github.com/Verbal81/IFE-Typhoon-Enhancement-Downloads/releases
+    about: "Hier gibt es die neuesten Versionen. Bitte vor einer Meldung zuerst aktualisieren."
