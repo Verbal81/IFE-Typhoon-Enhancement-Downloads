@@ -42,6 +42,11 @@ Bitte den Virenschutz nicht abschalten, sondern die Prüfsumme mit `SHA256SUMS.t
 Falls noch nicht geschehen: Im Programm **„Status und Hilfe“** das **Support-ZIP** erstellen und hier anhängen. \
 Hinweis: Es kann deinen Windows-Benutzernamen enthalten und ist hier öffentlich sichtbar."""
 
+HINWEIS_ANTWORT = (
+    "Danke für deinen Hinweis! Er ist auf der Liste, Carlo schaut ihn sich an.\n\n---\n"
+    "_🤖 **Typhoon Support**: automatische Antwort._"
+)
+
 SYSTEM = """Du bist die automatische erste Hilfe für die Flugsimulator-Mods „Typhoon Enhancement“ (Einsitzer) \
 und „TWIN“ (Zweisitzer) für Microsoft Flight Simulator. Entwickler ist Carlo.
 
@@ -129,6 +134,12 @@ def main():
 
     if any(l["name"] == LABEL for l in issue.get("labels", [])):
         print("Schon beantwortet, nichts zu tun.")
+        return
+
+    if any(l["name"] == "hinweis" for l in issue.get("labels", [])):
+        github("POST", f"issues/{nummer}/comments", {"body": HINWEIS_ANTWORT})
+        github("POST", f"issues/{nummer}/labels", {"labels": [LABEL]})
+        print(f"Dank für Hinweis #{nummer} gepostet.")
         return
 
     ergebnis = None

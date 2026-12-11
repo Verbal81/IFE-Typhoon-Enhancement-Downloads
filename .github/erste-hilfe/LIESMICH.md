@@ -1,6 +1,6 @@
 # Automatische erste Hilfe
 
-Bei jeder **neuen Meldung** (Issue) in diesem Repo läuft die Automatik `Erste Hilfe`:
+Bei jeder **neuen Meldung** (Issue) in diesem Repo läuft die Automatik `Erste Hilfe`. Meldungen mit dem Label `hinweis` (Verbesserungsideen) bekommen nur einen kurzen Dank. Für alle anderen gilt:
 
 1. Sie liest die Meldung und das Wissen aus [`WISSEN.md`](WISSEN.md).
 2. Claude schreibt eine kurze erste Hilfe auf Deutsch als Kommentar unter die Meldung. Die Antwort ist als „Typhoon Support, automatisch mit KI erstellt“ gekennzeichnet und gibt sich nicht als Carlo aus.
