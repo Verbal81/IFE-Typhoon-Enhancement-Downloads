@@ -1,0 +1,24 @@
+name: "Frage stellen"
+description: "Frage zur Installation oder Bedienung des Typhoon Enhancement Mod (Einsitzer)? Hier fragen."
+title: "[Frage] "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **Support gibt es hier nur für den Eurofighter Typhoon Enhancement Mod (Einsitzer).**
+
+        Stell deine Frage einfach in eigenen Worten. Alles hier ist **öffentlich sichtbar**.
+  - type: textarea
+    id: frage
+    attributes:
+      label: Deine Frage
+    validations:
+      required: true
+  - type: input
+    id: versionen
+    attributes:
+      label: Version (falls bekannt)
+      description: Aus „Status und Hilfe“, z. B. „1.38.36“
+    validations:
+      required: false
