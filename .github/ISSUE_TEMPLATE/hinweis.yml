@@ -1,0 +1,66 @@
+name: "Hinweis oder Vorschlag"
+description: "Dir ist etwas aufgefallen oder du hast eine Idee, wie der Mod besser wird? Hier rein."
+title: "[Hinweis] "
+labels: ["hinweis"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke für deinen Hinweis! Jeder Hinweis wird gesammelt und nach und nach abgearbeitet.
+        Wenn etwas **kaputt** ist, nimm bitte lieber das Formular **„Problem melden“**.
+
+        Alles hier ist **öffentlich sichtbar**.
+
+  - type: dropdown
+    id: paket
+    attributes:
+      label: Worum geht es?
+      options:
+        - Typhoon Enhancement (Einsitzer)
+        - TWIN (Zweisitzer)
+        - Beide
+        - Installation / Updates
+        - Sonstiges
+    validations:
+      required: true
+
+  - type: dropdown
+    id: bereich
+    attributes:
+      label: Welcher Bereich?
+      options:
+        - Cockpit / Displays / Instrumente
+        - Flugverhalten / Triebwerke
+        - Waffen / Systeme
+        - Optik / Lackierungen / Licht
+        - Sound
+        - Steuerung / Tastenbelegung
+        - Installation / Updates
+        - Sonstiges
+    validations:
+      required: true
+
+  - type: textarea
+    id: hinweis
+    attributes:
+      label: Dein Hinweis
+      description: Was ist dir aufgefallen, oder was wünschst du dir? Bilder kannst du einfach hineinziehen.
+      placeholder: "z. B. Im echten Eurofighter zeigt das linke Display beim Start zuerst ... an."
+    validations:
+      required: true
+
+  - type: textarea
+    id: quelle
+    attributes:
+      label: Woher weißt du das? (optional)
+      description: z. B. Handbuch, Video, eigene Erfahrung. Gern mit Link.
+    validations:
+      required: false
+
+  - type: input
+    id: versionen
+    attributes:
+      label: Versionen (falls bekannt)
+      description: Aus „Status und Hilfe“, z. B. „Enhancement 1.38.36, TWIN 1.0.37“
+    validations:
+      required: false
