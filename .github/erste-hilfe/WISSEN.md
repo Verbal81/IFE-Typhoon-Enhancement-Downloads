@@ -1,32 +1,31 @@
 # Wissen für die automatische erste Hilfe
 
-Diese Datei liest die Automatik bei jeder neuen Meldung. Carlo kann sie jederzeit ergänzen:
-Datei auf GitHub öffnen, auf den Stift klicken, Text ändern, speichern. Ab der nächsten Meldung gilt der neue Stand.
+Diese Datei liest die automatische erste Hilfe bei jedem Durchlauf. Carlo kann sie jederzeit ergänzen:
+Datei auf GitHub öffnen, auf den Stift klicken, Text ändern, speichern. Ab dem nächsten Durchlauf gilt der neue Stand.
 
-## Die Pakete
+## Wofür es hier Support gibt
 
-- **Typhoon Enhancement** ist der Einsitzer. **TWIN** ist der Zweisitzer.
-- Beide teilen sich einen **Hintergrund-Helfer** und die **Tastenbelegung**.
-- Das Programm **„Status und Hilfe“** zeigt die installierten Versionen und erstellt das **Support-ZIP**.
-- Aktuelle Versionen (Stand 11.12.2026): **Enhancement 1.38.36** und **TWIN 1.0.37**.
+- Hier gibt es Support **nur für den Typhoon Enhancement (Einsitzer)**.
+- Betrifft eine Meldung ein anderes Flugzeug oder Paket, freundlich sagen, dass es hier **nur Support für den Typhoon Enhancement Einsitzer** gibt, und keine weiteren Auskünfte dazu geben. Keine anderen Pakete beim Namen nennen.
+
+## Das Paket
+
+- Das Programm **„Status und Hilfe“** zeigt die installierte Version und erstellt das **Support-ZIP**.
+- Aktuelle Version (Stand 11.12.2026): **Enhancement 1.38.36**.
 - Downloads gibt es nur auf der Release-Seite dieses Repos:
   https://github.com/Verbal81/IFE-Typhoon-Enhancement-Downloads/releases
   Dort liegt öffentlich gerade noch die Vorabversion **R16 RC3 (Enhancement 1.38.32)**. Neuere Stände verteilt Carlo bis zur Veröffentlichung direkt.
-- **TWIN liegt nicht öffentlich auf GitHub.** TWIN-Updates bekommt man direkt von Carlo. Meldungen zu TWIN sind hier trotzdem richtig.
-- Diese Versionen nicht verwenden, sie hatten bekannte Fehler: Enhancement **1.38.33** und **1.38.34**, TWIN **1.0.34** und **1.0.35**.
+- Diese Versionen nicht verwenden, sie hatten bekannte Fehler: Enhancement **1.38.33** und **1.38.34**.
 
 ## Häufige Ursachen
 
-### 1. Nur eines der beiden Pakete aktualisiert (häufigste Ursache)
-Wer Einsitzer und TWIN hat, muss **immer beide** auf den neuesten Stand bringen, weil sie sich Helfer und Tastenbelegung teilen.
-- Reihenfolge: **zuerst Enhancement, dann TWIN**.
-- Vorher den Simulator schließen. Danach den Simulator einmal neu starten.
-- Typische Anzeichen: Tasten gehen nicht mehr, Displays oder Zusatzfunktionen fehlen, Setup bricht ab, z. B. mit „SuiteStart.exe fehlt“ (das passiert mit Enhancement 1.38.33 bei älterem TWIN; Lösung: neueste Enhancement-Version, dann neueste TWIN-Version).
-- Versionen prüfen: im Programm „Status und Hilfe“.
+### 1. Veraltete oder fehlerhafte Version
+- Version im Programm „Status und Hilfe“ prüfen und mit der aktuellen Version oben vergleichen.
+- Vor dem Update den Simulator schließen, danach einmal neu starten.
 
 ### 2. PowerShell-Fenster beim Windows-Start
-Ein kurz aufblitzendes oder offenes blaues PowerShell-Fenster beim Hochfahren kommt vom **alten Installer bis Enhancement 1.38.32 / TWIN 1.0.33**. Die neuen Versionen (ab Enhancement 1.38.35 / TWIN 1.0.36) starten ohne dieses Fenster.
-- Lösung: auf die aktuellen Versionen aktualisieren (Reihenfolge wie oben). Das Fenster ist harmlos.
+Ein kurz aufblitzendes oder offenes blaues PowerShell-Fenster beim Hochfahren kommt vom **alten Installer bis Enhancement 1.38.32**. Neuere Versionen (ab Enhancement 1.38.35) starten ohne dieses Fenster.
+- Lösung: auf die aktuelle Version aktualisieren. Das Fenster ist harmlos.
 
 ### 3. MSFS wechselt von selbst das Steuerungsprofil
 Der Simulator stellt manchmal eigenständig ein anderes Steuerungsprofil ein, dann passen Tasten oder Joystick nicht mehr.
@@ -41,7 +40,7 @@ Die Setup-Dateien sind (noch) nicht digital signiert. Darum zeigt Windows SmartS
 - **Den Virenschutz bitte nicht abschalten.** Löscht der Scanner die Datei, ein Bildschirmfoto mit dem Namen der Erkennung schicken (bei Defender: Windows-Sicherheit > Viren- & Bedrohungsschutz > Schutzverlauf). Dann meldet Carlo den Fehlalarm beim Hersteller.
 
 ## Allgemeine erste Schritte, wenn nichts davon passt
-1. Simulator schließen, beide Pakete auf den neuesten Stand bringen (erst Enhancement, dann TWIN), Simulator neu starten.
+1. Simulator schließen, Enhancement auf den neuesten Stand bringen, Simulator neu starten.
 2. Im Programm „Status und Hilfe“ das Support-ZIP erstellen und an die Meldung anhängen.
 
 ## Datenschutz

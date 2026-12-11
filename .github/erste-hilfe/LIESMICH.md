@@ -1,5 +1,7 @@
 # Automatische erste Hilfe
 
+**Support gibt es hier nur für den Typhoon Enhancement (Einsitzer).**
+
 Läuft ohne Zusatzkosten: GitHub Actions ist für öffentliche Repos kostenlos, und die Antworten schreibt Claude über Carlos bestehendes Abo.
 
 ## Ablauf

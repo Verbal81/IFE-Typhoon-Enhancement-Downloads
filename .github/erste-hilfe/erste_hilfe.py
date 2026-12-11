@@ -18,6 +18,7 @@ FUSS = "\n\n---\n_🤖 **Typhoon Support**: automatische Antwort._"
 
 EINGANG = (
     "Danke für deine Meldung! Sie ist angekommen.\n\n"
+    "**Hier gibt es Support nur für den Typhoon Enhancement (Einsitzer).**\n\n"
     "In den nächsten Stunden bekommst du hier eine **erste Hilfe** mit den wahrscheinlichsten Ursachen. "
     "Falls noch nicht geschehen: Im Programm **„Status und Hilfe“** das **Support-ZIP** erstellen und hier anhängen. "
     "Hinweis: Es kann deinen Windows-Benutzernamen enthalten und ist hier öffentlich sichtbar." + FUSS
