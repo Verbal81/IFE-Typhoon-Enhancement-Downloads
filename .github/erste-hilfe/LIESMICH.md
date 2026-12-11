@@ -3,7 +3,7 @@
 Bei jeder **neuen Meldung** (Issue) in diesem Repo läuft die Automatik `Erste Hilfe`:
 
 1. Sie liest die Meldung und das Wissen aus [`WISSEN.md`](WISSEN.md).
-2. Claude schreibt eine kurze erste Hilfe auf Deutsch als Kommentar unter die Meldung.
+2. Claude schreibt eine kurze erste Hilfe auf Deutsch als Kommentar unter die Meldung. Die Antwort ist als „Typhoon Support, automatisch mit KI erstellt“ gekennzeichnet und gibt sich nicht als Carlo aus.
 3. Die Meldung bekommt das Label `erste-hilfe`.
 4. Ist das Problem unklar, liegt ein Fehler im Mod nahe oder wäre eine neue Version nötig, bekommt die Meldung zusätzlich das Label **`carlo-gefragt`** und der Kommentar erwähnt **@Verbal81**. Dadurch kommt eine GitHub-Benachrichtigung.
 
