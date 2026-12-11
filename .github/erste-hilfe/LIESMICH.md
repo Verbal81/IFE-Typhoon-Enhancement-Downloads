@@ -1,28 +1,22 @@
 # Automatische erste Hilfe
 
-Bei jeder **neuen Meldung** (Issue) in diesem Repo läuft die Automatik `Erste Hilfe`. Meldungen mit dem Label `hinweis` (Verbesserungsideen) bekommen nur einen kurzen Dank. Für alle anderen gilt:
+Läuft ohne Zusatzkosten: GitHub Actions ist für öffentliche Repos kostenlos, und die Antworten schreibt Claude über Carlos bestehendes Abo.
 
-1. Sie liest die Meldung und das Wissen aus [`WISSEN.md`](WISSEN.md).
-2. Claude schreibt eine kurze erste Hilfe auf Deutsch als Kommentar unter die Meldung. Die Antwort ist als „Typhoon Support, automatisch mit KI erstellt“ gekennzeichnet und gibt sich nicht als Carlo aus.
-3. Die Meldung bekommt das Label `erste-hilfe`.
-4. Ist das Problem unklar, liegt ein Fehler im Mod nahe oder wäre eine neue Version nötig, bekommt die Meldung zusätzlich das Label **`carlo-gefragt`** und der Kommentar erwähnt **@Verbal81**. Dadurch kommt eine GitHub-Benachrichtigung.
+## Ablauf
+
+1. **Sofort (GitHub, kostenlos):** Eine neue Meldung bekommt eine kurze Eingangsbestätigung und das Label `wartet-auf-erste-hilfe`.
+   Meldungen mit dem Label `hinweis` (Verbesserungsideen) bekommen nur einen kurzen Dank.
+2. **Alle paar Stunden (geplante Aufgabe in Carlos Claude-Projekt):** Claude sucht Meldungen mit `wartet-auf-erste-hilfe`,
+   liest [`WISSEN.md`](WISSEN.md) und schreibt eine kurze erste Hilfe auf Deutsch darunter. Danach wird das Label zu `erste-hilfe`.
+3. **Carlo wird dazugeholt**, wenn der Fall unklar ist, ein Fehler im Mod naheliegt oder eine neue Version nötig wäre:
+   Label `carlo-gefragt` und Erwähnung von @Verbal81. Zusätzlich meldet die geplante Aufgabe neue Meldungen im Claude-Projekt.
+
+Die Antworten sind als „Typhoon Support, automatisch mit KI erstellt“ gekennzeichnet. Sie erscheinen unter Carlos
+GitHub-Konto, weil die geplante Aufgabe mit seinem Zugang schreibt.
 
 Die Automatik **antwortet nur**. Sie baut keine Installer, lädt nichts hoch und ändert nichts an Releases.
 
-## Einrichten (einmalig)
-
-- **API-Schlüssel:** Unter *Settings > Secrets and variables > Actions > New repository secret* ein Secret
-  mit dem Namen `ANTHROPIC_API_KEY` anlegen. Den Schlüssel gibt es unter https://platform.claude.com (Konto bei der Claude Console,
-  getrennt vom claude.ai-Abo). Kosten: grob wenige Cent pro Meldung.
-- **Ohne Schlüssel** postet die Automatik eine feste Checkliste mit den häufigsten Ursachen und fragt immer Carlo dazu.
-
-## Benachrichtigungen
-
-- Als Besitzer bekommst du für jede neue Meldung eine GitHub-Benachrichtigung (E-Mail bzw. GitHub-App), solange du das Repo beobachtest
-  (*Watch* oben rechts, mindestens „Participating and @mentions“ für die `carlo-gefragt`-Fälle, „All Activity“ für alle Meldungen).
-- Alle Meldungen, die dich brauchen: Issues mit dem Label `carlo-gefragt`.
-
 ## Wissen ändern
 
-`WISSEN.md` auf GitHub öffnen, Stift anklicken, ändern, speichern. Gilt ab der nächsten Meldung.
+`WISSEN.md` auf GitHub öffnen, Stift anklicken, ändern, speichern. Gilt ab dem nächsten Durchlauf.
 Bei neuen Versionen bitte dort die Zeile „Aktuelle Versionen“ anpassen.
